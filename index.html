@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XL Boutique | Boutique en Fracc. Villa del Roble, Mexicali</title>
+  <meta name="description" content="XL Boutique en C. San Luis Río Colorado 898, Fraccionamiento Villa del Roble, 21395 Mexicali, B.C. Compras en tienda y entrega a domicilio." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>📍 C. San Luis Río Colorado 898, Fracc. Villa del Roble, 21395 Mexicali, B.C.</span>
+      <span>🕒 Abre a las 12:00 p.m. · 📞 686 107 4834</span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="./index.html">
+        <span class="logo-badge">XL</span>
+        <span>XL Boutique</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a class="active" href="./index.html">Inicio</a></li>
+        <li><a href="./coleccion.html">Estilos</a></li>
+        <li><a href="./contacto.html">Ubicación</a></li>
+        <li><a class="btn" href="#consultar">Consultar / Pedir</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="pill">★ 4.3 (7 opiniones) · Villa del Roble, Mexicali</span>
+        <h1>Moda, estilo y atención cercana en XL Boutique</h1>
+        <p>
+          Descubre prendas con estilo y excelente atención en <strong>XL Boutique</strong>, ubicada en Fraccionamiento Villa del Roble, Mexicali. Realiza compras en tienda o solicita entrega a domicilio.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#consultar">Consultar por WhatsApp</a>
+          <a class="btn btn-outline" href="./coleccion.html">Ver estilos</a>
+        </div>
+        <div class="badges">
+          <span class="badge">✓ Compras en tienda</span>
+          <span class="badge">✓ Entrega a domicilio</span>
+          <span class="badge">✓ Atención personalizada</span>
+        </div>
+      </div>
+
+      <div class="card" id="consultar">
+        <h3 style="margin-bottom: 4px;">Consulta rápida o envío</h3>
+        <p style="margin-bottom: 14px;">Escríbenos directo por WhatsApp para apartar o consultar modelos.</p>
+        <form id="consulta-form">
+          <div class="form-group">
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" required placeholder="Ej. Valeria Ortiz" />
+          </div>
+          <div class="form-group">
+            <label for="modalidad">Modalidad</label>
+            <select id="modalidad">
+              <option>Compra en tienda</option>
+              <option>Entrega a domicilio</option>
+              <option>Consulta de disponibilidad / regalo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="prenda">Estilo, talla o comentario (opcional)</label>
+            <input type="text" id="prenda" placeholder="Ej. Conjunto casual, vestido, talla XL" />
+          </div>
+          <button class="btn" type="submit" style="width: 100%;">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Lo que encuentras en XL Boutique</h2>
+        <p>Opciones pensadas para el día a día, salidas especiales o un detalle para regalar.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">Estilo diario</span>
+          <h3>Blusas, Tops y Conjuntos</h3>
+          <p>Prendas versátiles y cómodas para lucir con estilo en cualquier momento del día.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Ocasiones</span>
+          <h3>Vestidos y Outfits</h3>
+          <p>Diseños favorecedores para reuniones, salidas y celebraciones en Mexicali.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Comodidad</span>
+          <h3>Entrega a Domicilio</h3>
+          <p>Coordina tu pedido por WhatsApp o teléfono y recíbelo sin complicaciones.</p>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 32px;">
+        <a class="btn btn-outline" href="./coleccion.html">Ver más detalles →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Comentarios de quienes nos visitan</h2>
+        <p>Calificación promedio de 4.3 estrellas en Google Maps.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div style="color: var(--primary); font-weight: 700; margin-bottom: 8px;">★★★★★</div>
+          <p style="color: var(--text);">“Excelente atención, súper recomiendo la boutique tiene muy bonita ropa”</p>
+          <p style="margin-top: 10px; font-size: 0.88rem;"><strong>— Claudia Vazquez</strong></p>
+        </div>
+        <div class="card">
+          <div style="color: var(--primary); font-weight: 700; margin-bottom: 8px;">★★★★★</div>
+          <p style="color: var(--text);">“Buen servicio del personal. Gracias. Hasta la próxima visita.”</p>
+          <p style="margin-top: 10px; font-size: 0.88rem;"><strong>— Fernando Rubio</strong> · Local Guide</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>XL Boutique</h4>
+        <p style="font-size: 0.92rem;">Boutique en Fraccionamiento Villa del Roble, Mexicali, B.C.</p>
+      </div>
+      <div>
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./coleccion.html">Estilos</a></li>
+          <li><a href="./contacto.html">Ubicación y Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>📞 <a href="tel:+526861074834">686 107 4834</a></li>
+          <li>💬 <a href="https://wa.me/526861074834" target="_blank" rel="noopener">WhatsApp Directo</a></li>
+          <li>🌐 <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Dirección</h4>
+        <p style="font-size: 0.9rem;">C. San Luis Río Colorado 898, Fracc. Villa del Roble, 21395 Mexicali, B.C.</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 XL Boutique · Mexicali, Baja California.</div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/526861074834?text=Hola%2C%20quisiera%20consultar%20en%20XL%20Boutique." target="_blank" rel="noopener">💬 WhatsApp</a>
+  <script src="./app.js"></script>
+</body>
+</html>
